@@ -60,22 +60,26 @@
         <form class="mt-6 grid gap-4 md:grid-cols-2" action="lister-projets.html" method="get">
           <div class="space-y-2 rounded-xl border border-slate-200 bg-slate-50 p-4">
             <label class="block text-sm font-bold text-steel" for="libelle">Libellé du projet</label>
-            <input class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 outline-none transition focus:border-sky-600 focus:ring-4 focus:ring-sky-200" id="libelle" name="libelle" type="text" placeholder="Ex: Plateforme DevOps CI/CD" required />
+            <input class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 outline-none transition focus:border-sky-600 focus:ring-4 focus:ring-sky-200" id="libelle" name="libelle" type="text" minlength="4" placeholder="Ex: Plateforme DevOps CI/CD" required />
+            <p class="text-xs text-slate-500">Minimum 4 caractères pour un titre lisible.</p>
           </div>
 
           <div class="space-y-2 rounded-xl border border-slate-200 bg-slate-50 p-4 md:col-span-2">
             <label class="block text-sm font-bold text-steel" for="description">Description</label>
-            <textarea class="min-h-36 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 outline-none transition focus:border-sky-600 focus:ring-4 focus:ring-sky-200" id="description" name="description" rows="6" placeholder="Décrivez le contexte, les objectifs, les fonctionnalités et les résultats du projet." required></textarea>
+            <textarea class="min-h-36 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 outline-none transition focus:border-sky-600 focus:ring-4 focus:ring-sky-200" id="description" name="description" rows="6" minlength="20" placeholder="Décrivez le contexte, les objectifs, les fonctionnalités et les résultats du projet." required></textarea>
+            <p class="text-xs text-slate-500">Conseil: indique contexte, stack, role et impact.</p>
           </div>
 
           <div class="space-y-2 rounded-xl border border-slate-200 bg-slate-50 p-4">
             <label class="block text-sm font-bold text-steel" for="image">URL de l'image</label>
             <input class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 outline-none transition focus:border-sky-600 focus:ring-4 focus:ring-sky-200" id="image" name="image" type="url" placeholder="https://image-du-projet.com/capture.png" required />
+            <p class="text-xs text-slate-500">Utilise une URL publique directe (png, jpg, webp...).</p>
           </div>
 
           <div class="space-y-2 rounded-xl border border-slate-200 bg-slate-50 p-4 md:col-span-2">
             <label class="block text-sm font-bold text-steel" for="technologies">Technologies utilisées (séparées par des virgules)</label>
             <input class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 outline-none transition focus:border-sky-600 focus:ring-4 focus:ring-sky-200" id="technologies" name="technologies" type="text" placeholder="React, Node.js, PostgreSQL, Docker" required />
+            <p class="text-xs text-slate-500">Exemple: React, Express, PostgreSQL, Tailwind.</p>
           </div>
 
           <div class="space-y-2 rounded-xl border border-slate-200 bg-slate-50 p-4">
