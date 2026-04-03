@@ -15,6 +15,14 @@ Dans ce projet demo, Tailwind est integre via CDN:
 - Configuration locale via objet `tailwind.config` dans chaque page HTML
 - Polices Google Fonts pour une typographie plus expressive
 
+### Etapes pour debutant
+
+1. Ouvrir une page HTML du projet.
+2. Verifier la presence du script CDN Tailwind dans la balise `<head>`.
+3. Verifier la configuration `tailwind.config` (couleurs, typo, ombres).
+4. Modifier une classe utilitaire directement dans le HTML (ex: `text-steel` -> `text-sky-700`).
+5. Recharger la page et observer la difference.
+
 ## 3) Concepts utilises
 
 ### a) Couleurs
@@ -81,6 +89,18 @@ La demo montre la refactorisation complete des pages existantes:
 - [ajouter-projet.html](ajouter-projet.html)
 
 Le fichier [styles.css](styles.css) est conserve comme historique CSS initial, mais les pages refactorisees utilisent principalement Tailwind.
+
+## Historique pedagogique des commits
+
+Les commits ont ete volontairement decoupes par theme pour faciliter l'apprentissage:
+
+1. Migration de base vers Tailwind CDN
+2. Couleurs
+3. Typographie
+4. Arriere-plan
+5. Dimensionnement et espacement
+6. Bordures + modificateurs (hover/focus)
+7. Responsive design
 
 ## Pages prévues
 - index.html (présentation et concepts HTML/CSS + références)
