@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FULLSTACK_PORTFOLIO - Cours et Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              navy: "#0b1b2d",
+              steel: "#123252",
+              amber: "#f0a13b",
+              mist: "#f2f6fb"
+            },
+            fontFamily: {
+              body: ["Manrope", "sans-serif"],
+              display: ["Space Grotesk", "sans-serif"]
+            },
+            boxShadow: {
+              card: "0 16px 38px rgba(9, 25, 45, 0.12)"
+            }
+          }
+        }
+      };
+    </script>
+  </head>
+  <body class="min-h-screen bg-mist font-body text-slate-800">
+    <div class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_5%_0%,rgba(240,161,59,0.28),transparent_38%),radial-gradient(circle_at_92%_0%,rgba(17,68,119,0.16),transparent_42%)]"></div>
+
+    <header class="border-b-4 border-amber bg-[linear-gradient(130deg,#0b1b2d_0%,#123252_45%,#1d4f7a_100%)] px-4 py-10 text-center text-white">
+      <p class="inline-flex rounded-full border border-white/25 px-3 py-1 text-xs font-bold uppercase tracking-[0.2em] text-white/85">Tailwind Refactor</p>
+      <h1 class="mt-4 font-display text-4xl font-bold leading-tight md:text-5xl">Gestion de Portfolio</h1>
+      <p class="mx-auto mt-3 max-w-2xl text-sm text-white/85 md:text-base">Support de cours et demo d'application, refactorisé en Tailwind CSS pour apprentissage progressif.</p>
+    </header>
+
+    <nav class="sticky top-0 z-10 border-b border-white/20 bg-navy/95 px-4 py-3 backdrop-blur" aria-label="Navigation principale">
+      <div class="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-center gap-2 text-sm font-semibold text-white md:text-base">
+        <a class="rounded-full border border-white/20 px-4 py-2 transition hover:-translate-y-0.5 hover:bg-white/10" href="index.html">Accueil</a>
+        <a class="rounded-full border border-white/20 px-4 py-2 transition hover:-translate-y-0.5 hover:bg-white/10" href="lister-projets.html">Lister les projets</a>
+        <a class="rounded-full border border-white/20 px-4 py-2 transition hover:-translate-y-0.5 hover:bg-white/10" href="detailler-projet.html">Détailler un projet</a>
+        <a class="rounded-full border border-white/20 px-4 py-2 transition hover:-translate-y-0.5 hover:bg-white/10" href="ajouter-projet.html">Ajouter un projet</a>
+      </div>
+    </nav>
+
+    <main class="mx-auto w-full max-w-6xl space-y-5 px-4 py-7 md:space-y-6 md:py-10">
+      <section class="rounded-2xl border border-slate-200/90 bg-white/90 p-5 shadow-card backdrop-blur-sm md:p-8">
+        <h2 class="font-display text-2xl font-bold text-steel md:text-3xl">Mouhamed Sall</h2>
+        <p class="mt-3 text-base font-extrabold text-slate-800"><strong>Développeur Full Stack Junior | DevOps &amp; Cloud | Réseaux &amp; Systèmes</strong></p>
+        <p>
+          amethsl2218@gmail.com | +221 77 676 27 84 | Dakar, Sénégal
+        </p>
+        <p class="mt-2 text-sm text-slate-700 md:text-base">
+          <a class="font-semibold text-sky-800 underline decoration-amber decoration-2 underline-offset-4" href="https://github.com/Amethnb2218" target="_blank" rel="noopener noreferrer">github.com/Amethnb2218</a>
+          |
+          <a class="font-semibold text-sky-800 underline decoration-amber decoration-2 underline-offset-4" href="https://jolofera.com" target="_blank" rel="noopener noreferrer">jolofera.com</a>
+          |
+          <a class="font-semibold text-sky-800 underline decoration-amber decoration-2 underline-offset-4" href="https://linkedin.com/in/mouhamed-sall" target="_blank" rel="noopener noreferrer">linkedin.com/in/mouhamed-sall</a>
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-slate-200/90 bg-white/90 p-5 shadow-card backdrop-blur-sm md:p-8">
+        <h3 class="font-display text-xl font-bold text-steel md:text-2xl">Profil professionnel</h3>
+        <p class="mt-3">
+          Développeur Full Stack Junior et étudiant ingénieur en Génie Logiciel à l'ESP Dakar, avec une expérience opérationnelle chez Sonatel en supervision de services B2B et gestion d'équipes techniques en mode Agile. Fondateur de Jolofera (jolofera.com), une plateforme SaaS full stack de réservation et e-commerce pour salons et boutiques. En formation Cloud AWS à l'Orange Digital Center. Autonome, orienté résultats, passionné par le développement web, le cloud et les architectures distribuées.
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-slate-200/90 bg-white/90 p-5 shadow-card backdrop-blur-sm md:p-8">
+        <h3 class="font-display text-xl font-bold text-steel md:text-2xl">Compétences techniques</h3>
+        <ul class="mt-3 list-disc space-y-2 pl-5">
+          <li><strong>Langages:</strong> JavaScript (ES6+), HTML5, CSS3, Bash / Shell, C# (notions).</li>
+          <li><strong>Frontend:</strong> React 18, Next.js, Vite, Tailwind CSS, Framer Motion, React Router.</li>
+          <li><strong>Backend &amp; API:</strong> Node.js, Express.js, Prisma ORM, WebSocket, API REST, Google Auth.</li>
+          <li><strong>Base de données:</strong> PostgreSQL, MySQL.</li>
+          <li><strong>Cloud &amp; DevOps:</strong> AWS (formation ODC), Linux, Git, GitHub, CI/CD (notions), Docker (notions).</li>
+          <li><strong>Méthodes:</strong> Agile / Scrum, gestion de tickets, coordination d'équipe, reporting.</li>
+          <li><strong>Réseaux &amp; Télécoms:</strong> FTTH, FTTO, ADSL, Switch / Modem, Supervision réseau, GAIA, SONIS.</li>
+          <li><strong>Outils:</strong> Cloudinary, paiements multi-passerelles, Google Earth / KMZ, Excel.</li>
+        </ul>
+      </section>
+
+      <section class="rounded-2xl border border-slate-200/90 bg-white/90 p-5 shadow-card backdrop-blur-sm md:p-8">
+        <h3 class="font-display text-xl font-bold text-steel md:text-2xl">Expérience professionnelle</h3>
+        <ul class="mt-3 list-disc space-y-3 pl-5">
+          <li>
+            <strong>Pilote Production B2B - Fibre &amp; ADSL | Sonatel (Nov. 2024 - Déc. 2025, Dakar)</strong>
+            <ul class="mt-2 list-disc space-y-1 pl-5">
+              <li>Supervision et pilotage des productions B2B Fibre (FTTH/FTTO) et ADSL pour clients entreprises.</li>
+              <li>Management d'équipes techniques terrain en méthode Agile: priorisation, suivi sprints et blocages.</li>
+              <li>Analyse et résolution des incidents de production, suivi qualité de service (QoS).</li>
+              <li>Localisation de PBO via fichiers KMZ / Google Earth pour définition de plans B d'installation.</li>
+              <li>Vérification des recettes d'extensions réseau avec GAIA et SONIS avant déploiement client.</li>
+              <li>Coordination des opérations génie civil: plantation de poteaux, aiguillage, gestion pannes signal.</li>
+              <li>Reporting quotidien sur Excel: cas soldés, blocages actifs, interventions par prestataire.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Stagiaire - Réseaux &amp; Télécommunications | Sonatel (Juin 2024 - Nov. 2024, Dakar)</strong>
+            <ul class="mt-2 list-disc space-y-1 pl-5">
+              <li>Réalisation d'études FTTO et Liaisons Spécialisées.</li>
+              <li>Raccordement et chargement de PBO.</li>
+              <li>Survey terrain pour planification des déploiements réseau.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Stagiaire - Cybersécurité &amp; Réseaux | Atech Cybersecurity (Mai 2024 - Juin 2024, Dakar)</strong>
+            <ul class="mt-2 list-disc space-y-1 pl-5">
+              <li>Installation et configuration de caméras IP pour vidéosurveillance.</li>
+              <li>Configuration de switches pour l'interconnexion des équipements réseau.</li>
+              <li>Mise en place d'un serveur de messagerie Microsoft Exchange.</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <section class="rounded-2xl border border-slate-200/90 bg-white/90 p-5 shadow-card backdrop-blur-sm md:p-8">
+        <h3 class="font-display text-xl font-bold text-steel md:text-2xl">Projet personnel principal</h3>
+        <p class="mt-3"><strong>Jolofera - Plateforme SaaS Réservation &amp; E-commerce (2024 - Présent)</strong></p>
+        <ul class="mt-2 list-disc space-y-2 pl-5">
+          <li>Fondateur et développeur Full Stack de la plateforme.</li>
+          <li>Conception d'une architecture multi-tenant pour salons de beauté, coiffeurs et boutiques.</li>
+          <li>Fonctionnalités: réservation en temps réel, achat de produits, paiement intégré multi-passerelles.</li>
+          <li>Stack: React 18, Vite, Tailwind, Framer Motion, React Router, Node.js, Express, Prisma, PostgreSQL, WebSocket.</li>
+          <li>Services intégrés: Cloudinary et Google Auth.</li>
+        </ul>
+      </section>
+
+      <section class="rounded-2xl border border-slate-200/90 bg-white/90 p-5 shadow-card backdrop-blur-sm md:p-8">
+        <h3 class="font-display text-xl font-bold text-steel md:text-2xl">Formation</h3>
+        <ul class="mt-3 list-disc space-y-2 pl-5">
+          <li>Diplôme d'Ingénieur Technologue - Génie Logiciel et Systèmes d'Information, ESP Dakar (2025 - 2026, en cours).</li>
+          <li>Formation Cloud Computing - Amazon Web Services (AWS), Orange Digital Center Dakar (2025 - en cours).</li>
+          <li>Diplôme Supérieur de Technicien - Télécommunications et Réseaux, ESP Dakar (2022 - 2024).</li>
+          <li>Baccalauréat - Collège SALDIA (2022).</li>
+        </ul>
+      </section>
+
+      <section class="rounded-2xl border border-slate-200/90 bg-white/90 p-5 shadow-card backdrop-blur-sm md:p-8">
+        <h3 class="font-display text-xl font-bold text-steel md:text-2xl">Certifications et langues</h3>
+        <ul class="mt-3 list-disc space-y-2 pl-5">
+          <li>Foundational C# with Microsoft - freeCodeCamp x Microsoft (Mars 2026).</li>
+          <li>Introduction to Data Engineering - IBM / Coursera (Mars 2026).</li>
+          <li>Business Analysis and Process Management - Coursera Project Network (2024).</li>
+          <li><strong>Français:</strong> Courant | <strong>Anglais:</strong> Technique | <strong>Wolof:</strong> Langue maternelle.</li>
+        </ul>
+      </section>
+
+      <section class="rounded-2xl border border-slate-200/90 bg-white/90 p-5 shadow-card backdrop-blur-sm md:p-8">
+        <h3 class="font-display text-xl font-bold text-steel md:text-2xl">Plan du support Tailwind</h3>
+        <ol class="mt-3 list-decimal space-y-2 pl-5">
+          <li>Présentation de Tailwind</li>
+          <li>Mise en place de l'environnement de développement</li>
+          <li>Concepts: couleurs, typographie, arrière-plan, dimensionnement, bordures, espacement, modificateurs, boîtes flexibles, responsive design, personnalisation</li>
+          <li>Références (adresses des sources de recherche)</li>
+          <li>Demo: refactorisation HTML/CSS existante en Tailwind</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="mt-8 border-t-2 border-amber/60 bg-[linear-gradient(140deg,#081426,#0f2742)] px-4 py-6 text-center text-sm text-slate-100 md:text-base">
+      <p>FULLSTACK_PORTFOLIO - Demo HTML/CSS - 2026</p>
+    </footer>
+  </body>
+</html>
